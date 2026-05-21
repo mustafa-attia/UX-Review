@@ -1,0 +1,342 @@
+/* Hero section */
+/* اتعلمت em , rem علشان اقدر احسن الريسبونسف  */
+@media (max-width:1100px){
+
+  .hero-container{
+    gap:50px;
+  }
+
+  .hero-title{
+    font-size:4.5rem;
+  }
+}
+
+@media (max-width:992px){
+
+  .hero-section{
+    padding:150px 0 80px;
+  }
+
+  .hero-container{
+    grid-template-columns:1fr;
+  }
+
+  .left-sec{
+    text-align:center;
+  }
+
+  .desc-box{
+    margin-inline:auto;
+  }
+
+  .hero-buttons{
+    justify-content:center;
+  }
+
+  .image{
+    max-width:700px;
+  }
+}
+
+@media (max-width:768px){
+
+  .hero-section{
+    padding:140px 0 70px;
+  }
+
+  .hero-title{
+    font-size:3.6rem;
+  }
+
+  .desc-box p{
+    font-size:1rem; 
+  }
+
+  .btn{
+    width:100%;
+  }
+
+  .hero-buttons{
+    flex-direction:column;
+  }
+
+  .featured-box{
+    right:0;
+  }
+}
+
+@media (max-width:576px){
+
+  .container{
+    width:min(100% - 20px,1400px);
+  }
+
+  .hero-section{
+    padding:120px 0 60px;
+  }
+
+  .hero-title{
+    font-size:2.7rem;
+    gap:8px;
+  }
+
+  .trend-box{
+    font-size:.7rem;
+    padding:10px 14px;
+  }
+
+  .desc-box{
+    padding:18px;
+  }
+
+  .desc-box p{
+    font-size:.95rem;
+    line-height:1.7;
+  }
+
+  .btn{
+    padding:16px 20px;
+    font-size:.9rem;
+  }
+
+  .hero-section::before{
+    width:80px;
+    height:80px;
+    left:10px;
+    top:70px;
+  }
+
+  .hero-section::after{
+    width:60px;
+    height:60px;
+    right:20px;
+    top:120px;
+  }
+
+  .featured-box{
+    font-size:.7rem;
+    padding:8px 12px;
+  }
+}
+
+/* blog section */
+
+@media (max-width:1100px){
+
+  .blog-container{
+    grid-template-columns:1fr;
+  }
+
+  .blog-sidebar{
+    position:static;
+  }
+}
+
+@media (max-width:768px){
+
+  .card{
+    flex-direction:column;
+    padding:25px;
+  }
+
+  .card-image{
+    width:100%;
+  }
+
+  .blog-title{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .trending-box,
+  .categories-box{
+    padding:22px;
+  }
+}
+
+@media (max-width:576px){
+
+  .blog-section{
+    padding:60px 0;
+  }
+
+  .card{
+    padding:20px;
+  }
+
+  .card-text h3{
+    font-size:1.4rem;
+  }
+
+  .card-list{
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .blog-btn{
+    width:100%;
+  }
+
+  .main-text span{
+    font-size:2rem;
+  }
+}
+
+/* community section */
+
+@media (max-width:992px){
+
+  .community-grid{
+    grid-template-columns:1fr;
+  }
+
+  .right-pane{
+    width:100%;
+  }
+
+  .cta-button{
+    width:100%;
+    justify-content:center;
+  }
+}
+
+@media (max-width:576px){
+
+  .community-section{
+    padding:70px 0;
+  }
+
+  .right-pane,
+  .info-box{
+    padding:22px;
+  }
+
+  .testimonial-card{
+    padding:20px;
+  }
+
+  .feature-item{
+    align-items:center;
+  }
+
+  .icon-box{
+    width:50px;
+    height:50px;
+  }
+
+  .feature-text{
+    font-size:.95rem;
+  }
+}
+
+/* footer section */
+@media (max-width: 1024px) {
+  .footer-main-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .footer-logo-row {
+    justify-content: center;
+  }
+
+  .footer-links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .footer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .footer-input,
+  .footer-submit-btn {
+    width: 100%;
+  }
+
+  .footer-bottom-row {
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+  }
+
+  .footer-legal-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-block {
+    padding: 60px 20px 30px;
+  }
+
+  .footer-brand-name {
+    font-size: 2rem;
+  }
+
+  .footer-section-title {
+    font-size: 1.4rem;
+  }
+
+  .footer-brand-desc,
+  .footer-newsletter-desc,
+  .footer-nav-link,
+  .footer-legal-link,
+  .footer-copyright {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .footer-input {
+    padding: 16px;
+    font-size: 0.95rem;
+  }
+
+  .footer-submit-btn {
+    padding: 16px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-block {
+    padding: 50px 15px 25px;
+  }
+
+  .footer-brand-name {
+    font-size: 1.7rem;
+  }
+
+  .footer-logo-box {
+    width: 55px;
+    height: 55px;
+    font-size: 1.2rem;
+  }
+
+  .footer-section-title {
+    font-size: 1.2rem;
+  }
+
+  .footer-brand-desc,
+  .footer-newsletter-desc {
+    font-size: 0.9rem;
+  }
+
+  .footer-input,
+  .footer-submit-btn {
+    font-size: 0.9rem;
+  }
+
+  .footer-legal-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
